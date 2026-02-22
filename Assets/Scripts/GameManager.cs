@@ -33,9 +33,16 @@ public class GameManager : MonoBehaviour
     }
 
     private BirdData _selectedBird;
+    private LevelData _currentLevel;
     private Dictionary<int, int> _levelStars = new Dictionary<int, int>();
 
     public BirdData SelectedBird => _selectedBird;
+
+    public LevelData CurrentLevel
+    {
+        get => _currentLevel;
+        set => _currentLevel = value;
+    }
 
     public void SelectBird(BirdData bird)
     {
